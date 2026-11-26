@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DompetKu — Anggaran Rumah Tangga</title>
+<meta name="description" content="DompetKu: situs anggaran rumah tangga yang berjalan offline di peramban — catat transaksi, atur amplop anggaran, kejar target tabungan, dan unduh laporan.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/"><span class="brand-mark">💰</span><span class="brand-name">DompetKu</span><span class="brand-sub">Anggaran Rumah Tangga</span></a>
+  <nav id="nav" aria-label="Navigasi utama"></nav>
+</header>
+<main id="view" class="wrap"></main>
+<footer class="wrap foot">
+  <p>DompetKu — semua data tersimpan di perangkatmu (localStorage), tidak pernah dikirim ke mana pun. Angka yang tampil pertama kali adalah <strong>data contoh</strong> keluarga fiktif.</p>
+</footer>
+<dialog id="editDialog" class="dialog"></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="state.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
